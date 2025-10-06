@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Local Invest – Investiere in deine Region</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="data.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="logo">Local&nbsp;Invest</div>
+      <nav>
+        <a href="landing.html">Start</a>
+        <a href="index.html" class="active">Projekte</a>
+        <a href="impact.html">Impact</a>
+        <a href="profile.html">Meine&nbsp;Invests</a>
+        <a href="community.html">Community</a>
+        <a href="about.html">Über&nbsp;uns</a>
+      </nav>
+    </header>
+    <main>
+      <section class="intro">
+        <div class="intro-layout">
+          <div class="intro-content">
+            <span class="intro-tag">Lokale Rendite, echter Impact</span>
+            <h1>Investiere in deine Region</h1>
+            <p>
+              Finde spannende lokale Projekte und beteilige dich an der
+              Wertschöpfung in deiner Umgebung. Filtere nach Themen, Rendite oder
+              Nachhaltigkeit und werde zum Heimatinvestor.
+            </p>
+            <div class="intro-actions">
+              <a href="invest.html" class="btn primary">Top Projekte entdecken</a>
+              <a href="about.html" class="btn secondary">So funktioniert's</a>
+            </div>
+            <div class="intro-stats">
+              <div class="stat-card">
+                <span class="stat-number">12,4&nbsp;Mio&nbsp;€</span>
+                <span class="stat-label">bereits finanziert</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-number">4,8&nbsp;%</span>
+                <span class="stat-label">Ø Rendite der Community</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-number">86&nbsp;%</span>
+                <span class="stat-label">Impact-Projekte</span>
+              </div>
+            </div>
+          </div>
+          <div class="intro-visual">
+            <div class="visual-card">
+              <h3>Warum lokal investieren?</h3>
+              <p calss="white-text">
+                Kuratiert von Expert:innen in deiner Region, mit transparenten Kennzahlen
+                und echten Geschichten hinter jedem Projekt.
+              </p>
+              <ul>
+                <li>Direkter Impact vor Ort</li>
+                <li>Kuratiertes Risikoprofil</li>
+                <li>Community Updates in Echtzeit</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="filter-shell">
+          <div class="filters">
+            <label>
+              Thema:
+              <select id="filter-theme">
+                <option value="alle">Alle</option>
+                <option value="nachhaltigkeit">Nachhaltigkeit</option>
+                <option value="gastronomie">Gastronomie</option>
+                <option value="handwerk">Handwerk</option>
+                <option value="digitalisierung">Digitalisierung</option>
+              </select>
+            </label>
+            <label>
+              Rendite:
+              <select id="filter-return">
+                <option value="alle">Alle</option>
+                <option value="niedrig">bis 3&nbsp;%</option>
+                <option value="mittel">3–6&nbsp;%</option>
+                <option value="hoch">ab 6&nbsp;%</option>
+              </select>
+            </label>
+          </div>
+          <div class="filter-note">Passe die Auswahl an deine Ziele an.</div>
+        </div>
+      </section>
+      <section id="project-list" class="project-list">
+        <!-- Die Projektkarten werden per JavaScript eingefügt -->
+      </section>
+    </main>
+    <footer>
+      <p>
+        &copy; 2025&nbsp;Local&nbsp;Invest – Dein Marktplatz für lokale
+        Beteiligung
+      </p>
+    </footer>
+  </body>
+</html>

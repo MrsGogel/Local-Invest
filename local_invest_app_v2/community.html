@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Community – Local Invest</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="community.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="logo">Local&nbsp;Invest</div>
+      <nav>
+        <a href="landing.html">Start</a>
+        <a href="index.html">Projekte</a>
+        <a href="impact.html">Impact</a>
+        <a href="profile.html">Meine&nbsp;Invests</a>
+        <a href="community.html" class="active">Community</a>
+        <a href="about.html">Über&nbsp;uns</a>
+      </nav>
+    </header>
+    <main>
+      <section class="page-hero">
+        <span class="intro-tag">Community &amp; Gamification</span>
+        <h1>Gemeinsam investieren, voneinander lernen</h1>
+        <p>
+          Teile Best Practices, lerne von anderen Investor:innen und steigere deinen Regional-Score. Unsere Community macht lokale Finanzierung erlebbar.
+        </p>
+      </section>
+
+      <section class="section section-light">
+        <header class="section-header">
+          <span class="section-kicker">Austausch auf Augenhöhe</span>
+          <h2>Neuigkeiten &amp; Beiträge</h2>
+          <p>Was bewegt die Community? Berichte über Projektfortschritte, Strategien und Impact-Erlebnisse.</p>
+        </header>
+        <div class="community-board">
+          <div id="post-list" class="post-list"></div>
+          <form id="post-form" class="post-form">
+            <label class="field-label" for="post-text">Dein Beitrag</label>
+            <textarea id="post-text" placeholder="Teile deine Erfahrungen oder stelle eine Frage..." required></textarea>
+            <div class="form-actions">
+              <button type="submit" class="btn primary">Posten</button>
+              <span class="hint">Bleibe respektvoll – wir moderieren gemeinsam.</span>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section class="section">
+        <header class="section-header">
+          <span class="section-kicker">Regional-Score</span>
+          <h2>Top Regionen im Monatsranking</h2>
+          <p>Die Punktzahl errechnet sich aus Investitionsvolumen, abgeschlossenen Projekten und Community-Aktivität.</p>
+        </header>
+        <ol id="region-list" class="ranking-list"></ol>
+      </section>
+    </main>
+    <footer>
+      <p>
+        &copy; 2025&nbsp;Local&nbsp;Invest – Dein Marktplatz für lokale
+        Beteiligung
+      </p>
+    </footer>
+  </body>
+</html>
